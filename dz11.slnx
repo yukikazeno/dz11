@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Lab13/Lab13.csproj" />
+  <Project Path="TumakovLabTests/TumakovLabTests.csproj" Id="0bce3efd-d05b-4c7f-abb4-22d3992e4ca5" />
+</Solution>

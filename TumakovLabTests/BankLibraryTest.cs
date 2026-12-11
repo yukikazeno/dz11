@@ -1,5 +1,4 @@
-﻿
-#define DEBUG_ACCOUNT
+﻿#define DEBUG_ACCOUNT
 using BankLibrary;
 namespace TumakovLabTests
 { 
@@ -47,7 +46,7 @@ namespace TumakovLabTests
 
             // Assert
             Assert.Equal(300m, account.Balance);
-            Assert.Throws<IndexOutOfRangeException>(() => account[0]); // Транзакция не добавилась
+            Assert.Throws<IndexOutOfRangeException>(() => account[0]);
         }
 
         [Fact]
@@ -87,7 +86,7 @@ namespace TumakovLabTests
             var acc1 = accountFabric.CreateBankAccount(AccountType.Текущий, 1000m, "Иван");
             var acc2 = accountFabric.CreateBankAccount(AccountType.Текущий, 1000m, "Иван");
 
-            // Act & Assert (номера счетов разные, поэтому объекты не равны)
+            // Act & Assert
             Assert.False(acc1 == acc2);
             Assert.True(acc1 != acc2);
             Assert.False(acc1.Equals(acc2));
@@ -103,7 +102,7 @@ namespace TumakovLabTests
 
             var accountFabric = new AccountFabric();
             var account = accountFabric.CreateBankAccount(AccountType.Текущий, 2500m, "Алексей Соколов");
-            account.PutMoney(500m); // Баланс станет 3000, операций в истории: 1
+            account.PutMoney(500m);
 
             try
             {

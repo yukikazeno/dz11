@@ -93,7 +93,7 @@ namespace BuildLibraryTest
             // Arrange
             var buildCreator = new Creator();
             var originalOut = Console.Out;
-            using var stringWriter = new StringWriter();
+            var stringWriter = new StringWriter();
             Console.SetOut(stringWriter);
 
             var building = buildCreator.CreateBuild(36.0, 12, 96, 3);

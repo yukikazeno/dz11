@@ -20,7 +20,7 @@ namespace BuildLibraryTest
             Assert.Equal((byte)10, b1.FloorsQuantity);
             Assert.Equal(80u, b1.ApartmentQuantity);
             Assert.Equal((byte)2, b1.EntrantsQuantity);
-            Assert.Equal(b1.BuildNum + 1, b2.BuildNum); // Номер второго здания на 1 больше первого
+            Assert.Equal(b1.BuildNum + 1, b2.BuildNum);
         }
 
         [Fact]

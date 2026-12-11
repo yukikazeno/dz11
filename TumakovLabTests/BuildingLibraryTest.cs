@@ -4,6 +4,7 @@ using Tumakov;
 
 namespace BuildLibraryTest
 {
+    [Collection("ConsoleTests")]
     public class BuildingTests
     {
         [Fact]

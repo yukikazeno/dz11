@@ -1,7 +1,8 @@
 ﻿#define DEBUG_ACCOUNT
 using BankLibrary;
 namespace TumakovLabTests
-{ 
+{
+    [Collection("ConsoleTests")]
     public class BankLibraryTest
     {
         [Fact]
@@ -97,7 +98,7 @@ namespace TumakovLabTests
         {
             // Arrange
             var originalOut = Console.Out;
-            using var stringWriter = new StringWriter();
+            var stringWriter = new StringWriter();
             Console.SetOut(stringWriter);
 
             var accountFabric = new AccountFabric();
